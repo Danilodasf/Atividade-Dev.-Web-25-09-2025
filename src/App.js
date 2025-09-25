@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import Counter from './components/Counter';
-import UserRegistration from './components/UserRegistration';
+import FormPage from './components/FormPage';
 import './App.css';
 
 function App() {
@@ -20,11 +20,11 @@ function App() {
   return (
     <div className="App">
       {!isRegistered ? (
-        <UserRegistration onRegistrationSuccess={handleRegistrationSuccess} />
+        <FormPage onRegistrationSuccess={handleRegistrationSuccess} />
       ) : (
         <div>
           <div className="user-info">
-            <span>Bem-vindo, {userData?.nome}!</span>
+            <span>Bem-vindo, {userData.nome}!</span>
             <button onClick={handleLogout} className="logout-btn">Sair</button>
           </div>
           <Counter />
