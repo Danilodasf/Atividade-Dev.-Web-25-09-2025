@@ -1,0 +1,84 @@
+.counter-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-family: 'Arial', sans-serif;
+}
+
+.counter-container h1 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.counter-display {
+  font-size: 6rem;
+  font-weight: bold;
+  margin: 2rem 0;
+  padding: 1rem 2rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  min-width: 200px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.counter-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.counter-btn {
+  padding: 1rem 2rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  min-width: 80px;
+}
+
+.counter-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.counter-btn:active {
+  transform: translateY(0);
+}
+
+.increment {
+  background: linear-gradient(45deg, #4CAF50, #45a049);
+  color: white;
+}
+
+.decrement {
+  background: linear-gradient(45deg, #f44336, #da190b);
+  color: white;
+}
+
+.reset {
+  background: linear-gradient(45deg, #ff9800, #f57c00);
+  color: white;
+}
+
+.increment:hover {
+  background: linear-gradient(45deg, #45a049, #4CAF50);
+}
+
+.decrement:hover {
+  background: linear-gradient(45deg, #da190b, #f44336);
+}
+
+.reset:hover {
+  background: linear-gradient(45deg, #f57c00, #ff9800);
+}
